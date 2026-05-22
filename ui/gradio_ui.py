@@ -28,14 +28,14 @@ class GradioUI:
                 _chat_fn,
                 title="Podcast Q&A Assistant",
                 description="Ask questions about podcast content, and I'll provide answers based on the retrieved information.",
-                theme="soft",
+                # theme="soft",
                 examples=[
                     "還有甚麼節目與這個主題相關",
                     "請告訴我這個節目討論了哪些主題？",
                     "這集節目中有提到哪些重要的觀點？",
                 ],
-                retry_btn="重試",
-                undo_btn="撤銷",
-                clear_btn="清除",
+                # retry_btn="重試",
+                # undo_btn="撤銷",
+                # clear_btn="清除",
             )
         iface.launch(share=True)

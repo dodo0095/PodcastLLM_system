@@ -1,0 +1,25 @@
+Requirement already satisfied: feedparser==6.0.11 in C:\Users\rsy\AppData\Local\Programs\Python\Python313\Lib\site-packages (6.0.11)
+Collecting requests==2.31.0
+  Using cached requests-2.31.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting beautifulsoup4==4.12.3
+  Using cached beautifulsoup4-4.12.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting tqdm==4.66.1
+  Using cached tqdm-4.66.1-py3-none-any.whl.metadata (57 kB)
+Collecting openai-whisper
+  Using cached openai_whisper-20250625.tar.gz (803 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting opencc-python-reimplemented
+  Using cached opencc_python_reimplemented-0.1.7-py2.py3-none-any.whl.metadata (4.6 kB)
+Collecting transformers==4.42.3
+  Using cached transformers-4.42.3-py3-none-any.whl.metadata (43 kB)
+Collecting sentence-transformers<3.0.0,>=2.6.1
+  Using cached sentence_transformers-2.7.0-py3-none-any.whl.metadata (11 kB)
+Collecting gradio==4.44.1
+  Using cached gradio-4.44.1-py3-none-any.whl.metadata (15 kB)
+Collecting accelerate
+  Downloading accelerate-1.13.0-py3-none-any.whl.metadata (19 kB)
